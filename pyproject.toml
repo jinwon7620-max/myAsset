@@ -1,0 +1,20 @@
+[project]
+name = "myasset"
+version = "0.1.0"
+description = "개인 자산 + 가계부 관리 시스템 (Python + AI)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.1",
+]
+
+[project.scripts]
+myasset = "myasset:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+link-mode = "copy"
